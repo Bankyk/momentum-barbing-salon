@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Momentum Barbershop &amp; Spa — Osogbo, Osun State, Nigeria</title>
+  <meta name="description" content="Momentum Barbershop and Spa — premium professional barbering and personal care in Osogbo, Osun State, Nigeria. Haircuts, pedicure, facial care and spa treatments." />
+  <meta name="theme-color" content="#080808" />
+  <meta property="og:title" content="Momentum Barbershop & Spa — Osogbo, Osun State" />
+  <meta property="og:description" content="Where precision grooming meets relaxation. Professional barbering and premium personal care at Momentum." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1920" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23080808'/%3E%3Crect x='7' y='7' width='50' height='50' rx='8' fill='none' stroke='%23C9A45C' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Georgia, serif' font-size='32' fill='%23C9A45C' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader-mark">M</span>
+    <span class="loader-word">Momentum</span>
+  </div>
+
+  <!-- Accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Momentum Barbershop and Spa — back to top">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-word">Momentum<span class="brand-sub">Barbershop &amp; Spa</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-gold btn-sm" href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Book an Appointment
+        </a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile navigation -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-nav" aria-label="Mobile navigation">
+      <a href="#home"><span class="mob-num">01</span>Home</a>
+      <a href="#about"><span class="mob-num">02</span>About</a>
+      <a href="#services"><span class="mob-num">03</span>Services</a>
+      <a href="#gallery"><span class="mob-num">04</span>Gallery</a>
+      <a href="#contact"><span class="mob-num">05</span>Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="btn btn-gold" href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Book an Appointment
+      </a>
+      <p class="mobile-menu-meta">Shop 1, Ayinde Plaza, Tinumola Street,<br />Osogbo, Osun State, Nigeria</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-bg" style="background-image: url('https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1920');" role="img" aria-label="Elegant barbershop interior with leather chairs"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-inner container">
+        <p class="eyebrow hero-eyebrow" data-reveal data-delay="0">Osogbo &bull; Osun State &bull; Nigeria</p>
+        <h1 class="hero-title" data-reveal data-delay="1">The Art of <em>Looking</em> Your Best.</h1>
+        <p class="hero-sub" data-reveal data-delay="2">Where precision grooming meets relaxation. Experience professional barbering and premium personal care at Momentum.</p>
+        <div class="hero-actions" data-reveal data-delay="3">
+          <a class="btn btn-gold" href="#services">Explore Our Services</a>
+          <a class="btn btn-ghost" href="#contact">Contact Us</a>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to the About section">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-line" aria-hidden="true"><span class="scroll-dot"></span></span>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Professional Barbering</span><i>&#10022;</i><span>Premium Spa</span><i>&#10022;</i><span>Precision Grooming</span><i>&#10022;</i><span>Osogbo, Osun State</span><i>&#10022;</i><span>Relaxation</span><i>&#10022;</i><span>Personal Care</span><i>&#10022;</i>
+        </div>
+        <div class="marquee-group">
+          <span>Professional Barbering</span><i>&#10022;</i><span>Premium Spa</span><i>&#10022;</i><span>Precision Grooming</span><i>&#10022;</i><span>Osogbo, Osun State</span><i>&#10022;</i><span>Relaxation</span><i>&#10022;</i><span>Personal Care</span><i>&#10022;</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-main">
+            <img src="https://images.pexels.com/photos/9201296/pexels-photo-9201296.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1400&w=1120" alt="Beard grooming tools and mirror arranged on a barbershop counter" decoding="async" loading="lazy" />
+          </div>
+          <div class="about-secondary">
+            <img src="https://images.pexels.com/photos/3998397/pexels-photo-3998397.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=860&w=720" alt="Barber styling a client’s beard in a modern barbershop" decoding="async" loading="lazy" />
+          </div>
+          <div class="about-badge" aria-hidden="true">
+            <span class="about-badge-mark">M</span>
+            <span class="about-badge-text">Momentum<br /><em>Osogbo, Nigeria</em></span>
+          </div>
+        </div>
+        <div class="about-text" data-reveal data-delay="1">
+          <p class="eyebrow">About Momentum</p>
+          <h2 id="about-heading">More than a haircut. It&rsquo;s an <em>experience.</em></h2>
+          <p>Momentum is a grooming destination dedicated to professional service, personal care and customer satisfaction. Step inside and you&rsquo;ll find a calm, considered space built around the idea that grooming is not just a task — it&rsquo;s a ritual worth taking seriously.</p>
+          <p>From the first conversation to the final finish, every detail is delivered with the same standard: precision, warmth and care. Whether you&rsquo;re in for a classic haircut or a relaxing spa ritual, the experience is designed around you.</p>
+          <ul class="about-points">
+            <li>Professional barbering</li>
+            <li>Spa &amp; personal care</li>
+            <li>Warm, unhurried atmosphere</li>
+          </ul>
+          <a class="btn btn-ghost" href="#services">Discover Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Our Services</p>
+          <h2 id="services-heading">Crafted for the <em>modern gentleman</em></h2>
+          <p class="section-sub">Four moments of care, delivered with precision. Pricing is arranged per service — simply enquire and we will be glad to help.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal data-delay="0">
+            <figure class="service-media">
+              <img src="https://images.pexels.com/photos/3998408/pexels-photo-3998408.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=780&w=1040" alt="Barber giving a meticulous haircut" decoding="async" loading="lazy" />
+            </figure>
+            <div class="service-body">
+              <span class="service-num">N°01</span>
+              <h3>Professional Haircuts</h3>
+              <p>Clean lines, sharp fades and timeless cuts — shaped with the precision the modern gentleman deserves.</p>
+              <div class="service-foot">
+                <span class="pricing-note">Contact us for pricing</span>
+                <a class="btn btn-gold btn-sm" href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20Professional%20Haircuts." target="_blank" rel="noopener">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal data-delay="1">
+            <figure class="service-media">
+              <img src="https://images.pexels.com/photos/34930127/pexels-photo-34930127.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=780&w=1040" alt="Professional pedicure session" decoding="async" loading="lazy" />
+            </figure>
+            <div class="service-body">
+              <span class="service-num">N°02</span>
+              <h3>Pedicure</h3>
+              <p>A dedicated foot treatment — careful care and polish for those who believe comfort matters at every stage.</p>
+              <div class="service-foot">
+                <span class="pricing-note">Contact us for pricing</span>
+                <a class="btn btn-gold btn-sm" href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20Pedicure." target="_blank" rel="noopener">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal data-delay="2">
+            <figure class="service-media">
+              <img src="https://images.pexels.com/photos/36436447/pexels-photo-36436447.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=780&w=1040" alt="Relaxing facial treatment at a spa" decoding="async" loading="lazy" />
+            </figure>
+            <div class="service-body">
+              <span class="service-num">N°03</span>
+              <h3>Facial Care</h3>
+              <p>Thoughtful skin care and rejuvenating facial treatment — designed to leave you feeling refreshed and re-energised.</p>
+              <div class="service-foot">
+                <span class="pricing-note">Contact us for pricing</span>
+                <a class="btn btn-gold btn-sm" href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20Facial%20Care." target="_blank" rel="noopener">Enquire</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal data-delay="3">
+            <figure class="service-media">
+              <img src="https://images.pexels.com/photos/19695948/pexels-photo-19695948.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=780&w=1040" alt="Relaxing foot soak at a spa" decoding="async" loading="lazy" />
+            </figure>
+            <div class="service-body">
+              <span class="service-num">N°04</span>
+              <h3>Spa &amp; Grooming Treatments</h3>
+              <p>Relaxing spa and grooming rituals, each finished with an attention to detail that speaks for itself.</p>
+              <div class="service-foot">
+                <span class="pricing-note">Contact us for pricing</span>
+                <a class="btn btn-gold btn-sm" href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20Spa%20and%20Grooming%20Treatments." target="_blank" rel="noopener">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Momentum -->
+    <section class="why" id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Why Momentum</p>
+          <h2 id="why-heading">The Momentum <em>standard</em></h2>
+          <p class="section-sub">Four reasons our clients return — not through promise, but through the quiet confidence of a job done well.</p>
+        </header>
+        <div class="why-grid">
+          <div class="why-item" data-reveal data-delay="0">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4.5 5.8v5.4c0 4.6 3.2 8.9 7.5 10.3 4.3-1.4 7.5-5.7 7.5-10.3V5.8L12 2.5z"/><path d="m8.8 11.9 2.3 2.3 4.3-4.3"/></svg>
+            </span>
+            <h3>Professional Service</h3>
+            <p>Careful, considered service on every cut and every treatment — the standard we hold ourselves to, every time.</p>
+          </div>
+          <div class="why-item" data-reveal data-delay="1">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.6S3.6 15.9 2.4 11.4C1.4 8 3.4 5.4 6.5 5.4c2 0 3.9 1.2 4.6 3.1.7-1.9 2.6-3.1 4.6-3.1 3.1 0 5.1 2.6 4.1 6-1.2 4.5-9.6 9.2-9.6 9.2z"/></svg>
+            </span>
+            <h3>Customer-Focused Experience</h3>
+            <p>A warm welcome and unhurried service — your experience is the priority, from the door to the final finish.</p>
+          </div>
+          <div class="why-item" data-reveal data-delay="2">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6.4 10-6.4S22 12 22 12s-3.6 6.4-10 6.4S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg>
+            </span>
+            <h3>Attention to Detail</h3>
+            <p>Precision cuts, careful finishing and a space that feels considered — the small things are exactly that.</p>
+          </div>
+          <div class="why-item" data-reveal data-delay="3">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10.5V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v2.5"/><path d="M4 13.2a2 2 0 0 1 4 0v.8h8v-.8a2 2 0 0 1 4 0V17a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3.8z"/><path d="M6.5 19v1.7M17.5 19v1.7"/></svg>
+            </span>
+            <h3>Comfortable Grooming Environment</h3>
+            <p>A calm, welcoming atmosphere designed for you to unwind — grooming as a moment of pause, not a chore.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Gallery</p>
+          <h2 id="gallery-heading">Inside <em>Momentum</em></h2>
+          <p class="section-sub">Modern haircuts, professional barbering, grooming stations and a clean barbershop interior — glimpses of the Momentum experience.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-reveal data-delay="0">
+            <a class="gallery-link" href="https://images.pexels.com/photos/20785317/pexels-photo-20785317.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1800&w=1480" aria-label="Enlarge image: Modern barbershop interiors">
+              <img src="https://images.pexels.com/photos/20785317/pexels-photo-20785317.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=740" alt="Stylish barbershop interior with leather chairs and brick walls" decoding="async" loading="lazy" />
+              <span class="gallery-caption">Modern barbershop interiors</span>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-reveal data-delay="1">
+            <a class="gallery-link" href="https://images.pexels.com/photos/3998417/pexels-photo-3998417.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1080&w=1485" aria-label="Enlarge image: Precision beard work">
+              <img src="https://images.pexels.com/photos/3998417/pexels-photo-3998417.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=680&w=1000" alt="Barber trimming a man’s beard with scissors" decoding="async" loading="lazy" />
+              <span class="gallery-caption">Precision beard work</span>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-reveal data-delay="2">
+            <a class="gallery-link" href="https://images.pexels.com/photos/5853395/pexels-photo-5853395.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1800&w=1515" aria-label="Enlarge image: Professional barbering">
+              <img src="https://images.pexels.com/photos/5853395/pexels-photo-5853395.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=760" alt="Barber in black trimming a man’s beard" decoding="async" loading="lazy" />
+              <span class="gallery-caption">Professional barbering</span>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-reveal data-delay="0">
+            <a class="gallery-link" href="https://images.pexels.com/photos/7697208/pexels-photo-7697208.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1520&w=2200" aria-label="Enlarge image: Grooming essentials">
+              <img src="https://images.pexels.com/photos/7697208/pexels-photo-7697208.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=760&w=1100" alt="Close-up of professional barber tools including clippers and scissors" decoding="async" loading="lazy" />
+              <span class="gallery-caption">Grooming essentials</span>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-reveal data-delay="1">
+            <a class="gallery-link" href="https://images.pexels.com/photos/19695978/pexels-photo-19695978.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1800&w=1800" aria-label="Enlarge image: Spa foot care">
+              <img src="https://images.pexels.com/photos/19695978/pexels-photo-19695978.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1000&w=1000" alt="Relaxing foot massage in a serene spa setting" decoding="async" loading="lazy" />
+              <span class="gallery-caption">Spa foot care</span>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-reveal data-delay="2">
+            <a class="gallery-link" href="https://images.pexels.com/photos/7697641/pexels-photo-7697641.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1400&w=2000" aria-label="Enlarge image: The grooming station">
+              <img src="https://images.pexels.com/photos/7697641/pexels-photo-7697641.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=1000" alt="Collection of grooming products and tools on a barbershop counter" decoding="async" loading="lazy" />
+              <span class="gallery-caption">The grooming station</span>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-reveal data-delay="0">
+            <a class="gallery-link" href="https://images.pexels.com/photos/11793730/pexels-photo-11793730.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1900&w=1900" aria-label="Enlarge image: Precision equipment">
+              <img src="https://images.pexels.com/photos/11793730/pexels-photo-11793730.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=950&w=950" alt="Close-up of a collection of hair clippers in a barbershop" decoding="async" loading="lazy" />
+              <span class="gallery-caption">Precision equipment</span>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-reveal data-delay="1">
+            <a class="gallery-link" href="https://images.pexels.com/photos/3998424/pexels-photo-3998424.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1400&w=2000" aria-label="Enlarge image: The client experience">
+              <img src="https://images.pexels.com/photos/3998424/pexels-photo-3998424.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=1000" alt="Bearded client receiving grooming care at a professional barbershop" decoding="async" loading="lazy" />
+              <span class="gallery-caption">The client experience</span>
+            </a>
+          </figure>
+        </div>
+
+        <p class="gallery-note" data-reveal>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="7.8" r="1.15" fill="currentColor"/></svg>
+          Demonstration imagery shown above — official Momentum photographs will replace these as they become available.
+        </p>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container reviews-inner">
+        <span class="reviews-mark" aria-hidden="true">&ldquo;</span>
+        <p class="eyebrow">Customer Reviews</p>
+        <h2 id="reviews-heading">Momentum, as shared by <em>our clients</em></h2>
+        <p class="reviews-text">We are proud of the people you leave Momentum with. Verified Google reviews are on their way — explore them once they are published.</p>
+        <button class="btn btn-gold reviews-btn" type="button" data-placeholder="Google review link will be activated once the verification is complete." aria-label="Read our Google reviews (placeholder)">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6l2.7 5.9 6.4.7-4.8 4.4 1.3 6.3L12 17.2 6.4 20l1.3-6.3L2.9 9.2l6.4-.7L12 2.6z"/></svg>
+          Read Our Google Reviews
+        </button>
+        <p class="reviews-note">Placeholder link — pending verification</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info" data-reveal>
+          <p class="eyebrow">Visit Us</p>
+          <h2 id="contact-heading">Get <em>in touch</em></h2>
+          <p class="contact-intro">Come experience Momentum in person — or get in touch over WhatsApp, and we will be glad to help you plan your visit.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">Address</span>
+                <p>Shop 1, Ayinde Plaza, Tinumola Street, Osogbo, Osun State, Nigeria</p>
+                <span class="contact-landmark">Landmark: Beside MRS Filling Station</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              </span>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a class="phone-link" href="tel:+2349043909204">+234 904 390 9204</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact-actions">
+            <a class="btn btn-gold" href="tel:+2349043909204">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+              Call Us
+            </a>
+            <a class="btn btn-outline" href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20your%20services." target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              WhatsApp Us
+            </a>
+            <a class="btn btn-text" href="https://www.google.com/maps/search/?api=1&query=Shop%201%2C%20Ayinde%20Plaza%2C%20Tinumola%20Street%2C%20Osogbo%2C%20Osun%20State%2C%20Nigeria" target="_blank" rel="noopener">
+              Get Directions
+              <svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m13 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="hours-card">
+            <span class="contact-label">Opening Hours</span>
+            <p class="hours-value">To be confirmed</p>
+            <p class="hours-note">Contact us on WhatsApp for the latest opening hours.</p>
+          </div>
+        </div>
+
+        <div class="contact-map" data-reveal data-delay="1">
+          <iframe title="Map to Momentum Barbershop and Spa on Tinumola Street, Osogbo" src="https://www.google.com/maps?q=Shop%201%2C%20Ayinde%20Plaza%2C%20Tinumola%20Street%2C%20Osogbo%2C%20Osun%20State%2C%20Nigeria&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="Momentum Barbershop and Spa — back to top">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-word">Momentum<span class="brand-sub">Barbershop &amp; Spa</span></span>
+        </a>
+        <p>Precision grooming and premium personal care — a quiet, considered experience at the heart of Osogbo.</p>
+        <a class="footer-phone" href="tel:+2349043909204">+234 904 390 9204</a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <address>
+          Shop 1, Ayinde Plaza, Tinumola Street<br />Osogbo, Osun State, Nigeria<br /><span class="footer-landmark">Beside MRS Filling Station</span>
+        </address>
+        <a href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20your%20services." target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow</h3>
+        <p class="footer-social-note">Social links pending verification.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram (placeholder)" data-placeholder="Instagram link will be added once verified.">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook (placeholder)" data-placeholder="Facebook link will be added once verified.">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21.9v-8.6h2.9l.4-3.3h-3.3V8c0-.96.28-1.6 1.65-1.6h1.75V3.6c-.3-.04-1.33-.13-2.53-.13-2.5 0-4.2 1.53-4.2 4.36v2.63H7.9v3.3h2.47v8.6h3.13z"/></svg>
+          </a>
+          <a href="https://wa.me/2349043909204?text=Hello%20Momentum%20Barbershop%20and%20Spa%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20your%20services." target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year">2026</span> Momentum Barbershop and Spa. All rights reserved.</p>
+        <p class="footer-tagline">Precision &bull; Elegance &bull; Osogbo, Osun State, Nigeria</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14.5 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox-figure" id="lightboxFigure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Next image">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9.5 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m5.5 11.5 6.5-6.5 6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
